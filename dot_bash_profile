@@ -85,3 +85,6 @@ tbc - termbin (url in clipboard)
 sslyze - SSL/TLS test tool
 dns-flush - flush dns cache
 EOF
+
+# Added by LM Studio CLI (lms)
+export PATH="$PATH:/Users/raboo/.cache/lm-studio/bin"

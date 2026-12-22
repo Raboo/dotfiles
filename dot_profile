@@ -57,6 +57,7 @@ alias dokken="KITCHEN_LOCAL_YAML=.kitchen.dokken.yml kitchen"
 alias 'sslyze'='docker run --rm -it nablac0d3/sslyze'
 alias dns-flush='sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder'
 alias cat='bat -pp'
+# alias scania_socks='ssh -D 9000 -q -C -N hpc-login1.sss.se.scania.com'
 export MANPAGER="sh -c 'col -bx | bat -l man -p'"
 export BAT_STYLE="numbers,changes"
 
@@ -77,3 +78,16 @@ defaults write com.apple.desktopservices DSDontWriteNetworkStores -bool TRUE
 defaults write com.apple.desktopservices DSDontWriteUSBStores -bool TRUE
 # Disable Apple Music/iTunes from hijacking the Play key
 launchctl unload -w /System/Library/LaunchAgents/com.apple.rcd.plist &>/dev/null
+
+#THIS MUST BE AT THE END OF THE FILE FOR SDKMAN TO WORK!!!
+export SDKMAN_DIR="$HOME/.sdkman"
+[[ -s "$HOME/.sdkman/bin/sdkman-init.sh" ]] && source "$HOME/.sdkman/bin/sdkman-init.sh"
+
+# Added by LM Studio CLI (lms)
+export PATH="$PATH:/Users/raboo/.cache/lm-studio/bin"
+
+
+# android development
+export ANDROID_HOME="$HOME/Library/Android/sdk"
+export JAVA_HOME="/Applications/Android Studio.app/Contents/jbr/Contents/Home"
+export PATH="$ANDROID_HOME/platform-tools:$PATH"
